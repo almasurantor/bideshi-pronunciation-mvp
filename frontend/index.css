@@ -3,18 +3,22 @@
 }
 
 :root {
-  /* Clean beige/yellow tone – Speaking Practice style */
-  --bg: #f5f0e6;
+  /* Bideshi Learning — cream + navy + gold (Duolingo-adjacent) */
+  --bg: #fdfcf0;
+  --welcome-bg: #f9f3e5;
   --surface: #ffffff;
   --card: #fdfcf9;
   --border: #e8e4dc;
   --text: #2c2c2c;
   --text-muted: #5c5c5c;
-  --primary: #2d3a6b;
+  --primary: #1a2b48;
+  --sidebar-bg: #1a2b48;
   --gold: #d4a02c;
   --gold-hover: #c49228;
-  --success: #4a7c59;
-  --error: #b84a4a;
+  --duo-gold: #eab308;
+  --duo-red: #b91c1c;
+  --success: #16a34a;
+  --error: #dc2626;
   --cream: #f0ebe0;
   --radius: 12px;
   --shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
@@ -26,10 +30,12 @@ body {
   background: var(--bg);
   color: var(--text);
   min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
 }
 
 .bangla {
